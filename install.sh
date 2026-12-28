@@ -10,9 +10,11 @@ DEST="${SKILLS_DIR:-$HOME/.claude/skills}"
 command -v git >/dev/null || { echo "git is required" >&2; exit 1; }
 if [ -d "$CACHE/.git" ]; then git -C "$CACHE" pull -q --ff-only; else mkdir -p "$(dirname "$CACHE")"; git clone -q --depth 1 "$REPO" "$CACHE"; fi
 mkdir -p "$DEST"
-if [ "$#" -gt 0 ]; then WANT=("$@"); else WANT=(); for d in "$CACHE"/skills/*/; do WANT+=("$(basename "$d")"); done; fi
+if [ "$#" -gt 0 ]; then WANT=("$@"); else WANT=(); for d in "$CACHE"/skills/*/; do [ -f "$d/SKILL.md" ] && WANT+=("$(basename "$d")"); done; fi
 for s in "${WANT[@]}"; do
   [ -f "$CACHE/skills/$s/SKILL.md" ] || { echo "unknown skill: $s" >&2; exit 1; }
   rm -rf "${DEST:?}/$s"; cp -R "$CACHE/skills/$s" "$DEST/$s"; echo "installed $s -> $DEST/$s"
 done
+# shared documents that the Blender production skills link to as ../references
+if [ -d "$CACHE/skills/references" ]; then mkdir -p "$DEST/references"; cp -R "$CACHE/skills/references/." "$DEST/references/"; fi
 echo "Done ($(git -C "$CACHE" rev-parse --short HEAD)). Start a new Claude Code session to load the skills."

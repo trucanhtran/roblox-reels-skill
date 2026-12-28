@@ -13,6 +13,8 @@ One skill that joins three others in this repo:
 | `cartoon-3d-short` / `claude-animated-shorts` | The render method: three.js in Remotion, toon shading, ink outlines, glide cameras, synthesized sound, QA |
 | `captions` | Word-synced captions kept clear of the Shorts UI, delivered burned in and as separate clips |
 
+For a more detailed hero than the template's code-built figures, make one with `blocky-character` (Blender) and load its GLB in the scene; its joints are named `khop_*`.
+
 Read those skills when you need depth on one area. This file is the short path from idea to finished file.
 
 The characters are original blocky figures. Never use Roblox logos, other creators' avatars, faces, scripts or videos.

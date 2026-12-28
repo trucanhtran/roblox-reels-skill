@@ -71,6 +71,22 @@ Claude skills that make story videos in code: Roblox-style "In this town, ..." s
 
 GIFs are 4 s, 270x480 (the cutout GIF is a vertical crop of a 16:9 video). The two Minecraft skills produce scripts and in-game takes rather than renders, and the <code>templates/bridge</code> render needs a large asset folder that is not bundled, so those three GIFs illustrate what the skill does.
 
+### Blender skills
+
+[`blocky-character`](skills/blocky-character) builds an original R6-style character from a reference picture with one headless Python script: sculpted hair, drawn face, denim and knit cloth, posable joints, and a light GLB for three.js or Remotion. It ships **Gạch** as the worked example.
+
+<p align="center"><img src="skills/blocky-character/examples/gach.jpg" width="720" alt="Gạch: denim jacket over a black hoodie and blue jeans, from the front, three-quarter and back"></p>
+
+General Blender know-how, from [arjun988/blender-skills](https://github.com/arjun988/blender-skills) (MIT). These drive Blender through the [blender-mcp](https://github.com/ahujasid/blender-mcp) addon. Start with [`blender-director`](skills/blender-director), which picks the others.
+
+| Skills | What they cover |
+|---|---|
+| [`character-artist`](skills/character-artist), [`hair-groom`](skills/hair-groom), [`rigging`](skills/rigging), [`animation`](skills/animation) | Characters: proportions, hair, bones, movement. |
+| [`blender-modeler`](skills/blender-modeler), [`hard-surface`](skills/hard-surface), [`prop-artist`](skills/prop-artist), [`environment-artist`](skills/environment-artist), [`sculpting`](skills/sculpting), [`retopology`](skills/retopology) | Modeling. |
+| [`materials`](skills/materials), [`uv-workflow`](skills/uv-workflow), [`texture-workflow`](skills/texture-workflow), [`lookdev`](skills/lookdev), [`lighting`](skills/lighting), [`camera-cinematography`](skills/camera-cinematography), [`rendering`](skills/rendering) | Surfaces, light, camera, render. |
+| [`stylized-style`](skills/stylized-style), [`anime-style`](skills/anime-style), [`cartoon-style`](skills/cartoon-style), [`realistic-style`](skills/realistic-style) | Art direction. |
+| [`asset-optimization`](skills/asset-optimization), [`export-pipeline`](skills/export-pipeline), [`qa-review`](skills/qa-review) | Clean up, export, check. |
+
 ## Install
 
 ### Claude Code: plugin (recommended)

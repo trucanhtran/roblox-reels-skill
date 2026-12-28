@@ -12,6 +12,11 @@ This repository bundles skills written by other people. Each keeps its own MIT l
 | `skills/minecraft-story` | https://github.com/fahniazz/claude-shorts-skills | MIT, (c) 2026 Fahni | license file copied into the folder |
 | `skills/growkaz-cutout-tales` | Grow With Kaz (supplied by the repository owner) | MIT, (c) 2026 Grow With Kaz | pycairo compatibility fix (`te()`), name tags size to their subtitle, new `render.py` (parallel encode, in-memory QC), `voice.py`, `mix.py`, faster-whisper option in `align.py`, `sfx.py` works with any shot module, SKILL.md rewritten |
 
+## Blender production skills (MIT)
+Copied from https://github.com/arjun988/blender-skills at commit `a681018`, MIT, (c) 2026 blender-skills contributors. The license file is copied into each folder.
+
+Folders in `skills/`: `blender-director`, `blender-modeler`, `hard-surface`, `prop-artist`, `environment-artist`, `character-artist`, `sculpting`, `retopology`, `uv-workflow`, `materials`, `texture-workflow`, `lighting`, `rendering`, `lookdev`, `asset-optimization`, `export-pipeline`, `qa-review`, `realistic-style`, `stylized-style` (the source's "lite" pack), plus `hair-groom`, `anime-style`, `cartoon-style`, `rigging`, `animation`, `camera-cinematography`, and `references` (shared documents, not a skill). Text unchanged. The source's other 70 skills are not included, so some "related skills" named in these files are missing here.
+
 `skills/roblox-reels` is new work in this repository (MIT, see `LICENSE`). Its `scripts/short_qa.py` comes from `claude-animated-shorts` (MIT, (c) 2026 Mr omi), and `scripts/captions.py` is a new implementation of the rules described in the `captions` skill.
 
 ## Preview GIFs
@@ -20,6 +25,9 @@ The GIFs in `docs/skills/` are 4-second previews for the README and the site.
 - `claude-animated-shorts.gif` is an illustration drawn for this repository.
 - `growkaz-cutout-tales.gif` is cut from that skill's own `examples/dustwater_western.py` render.
 - The other GIFs come from this repository's own renders or are drawn for this repository.
+
+## Cloth textures
+`skills/blocky-character/scripts/texture/` (also in `kenh/blender/texture/`) holds two cloth scans from the Blender Institute texture archive, CC0 according to https://studio.blender.org/blog/new-texture-library/. They were turned grey and made smaller. Sources: https://download.blender.org/archive/textures/fabrics/fabric_solid_24/ and https://download.blender.org/archive/textures/fabrics/fabric_solid_22/.
 
 ## Audio
 `skills/roblox-reels/assets/audio/` holds `numbers-bgm.mp3`, `in-this-town-huss.mp3` and `huss-huss-huss.mp3`. They are provided as supplied by the repository owner, with no license statement attached to the files. Confirm you have the right to use a track before publishing a video that contains it, or replace it with your own.
