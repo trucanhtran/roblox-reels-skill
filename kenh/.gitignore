@@ -1,0 +1,9 @@
+# file Blender nặng, dựng lại bằng: blender -b --factory-startup -P kenh/blender/dan.py -- <tên>
+*.blend
+*.blend1
+# symlink nên phải ghi không có dấu / ở cuối
+node_modules
+out/
+__pycache__/
+# bản sao mẫu Hat Town chỉ để chạy thử
+thu-may/
